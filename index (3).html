@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guru Kripa Medical Store</title>
+<meta name="claude:search" content="Website for Guru Kripa Medical Store, a pharmacy. Visitors can search health products, build an order list, send it or a prescription on WhatsApp, and read store details and policies. Clean green and white layout.">
+<style>
+:root{--bg:#f6faf8;--card:#fff;--ink:#12302a;--mute:#53706a;--g:#0b6b50;--on:#fff;--line:#cfe0da;--warn:#fff3d6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1a17;--card:#152521;--ink:#e6f2ee;--mute:#9bb8b0;--g:#5fd0ab;--on:#06231a;--line:#2a433c;--warn:#3a3018}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1a17;--card:#152521;--ink:#e6f2ee;--mute:#9bb8b0;--g:#5fd0ab;--on:#06231a;--line:#2a433c;--warn:#3a3018}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main,header,footer{max-width:60rem;margin:auto;padding:1rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}a{color:var(--g)}
+h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.1;margin:1.5rem 0 .5rem;color:var(--g)}
+h2{margin-top:2.5rem;border-bottom:2px solid var(--line)}
+.btn{display:inline-block;background:var(--g);color:var(--on);border:0;border-radius:6px;padding:.6rem 1rem;font:inherit;text-decoration:none;cursor:pointer}
+input,select,textarea{font:inherit;padding:.55rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);width:100%;margin:.25rem 0}
+ul.p{list-style:none;padding:0}ul.p li{display:flex;justify-content:space-between;gap:1rem;align-items:center;background:var(--card);border-bottom:1px solid var(--line);padding:.7rem}
+small{color:var(--mute);display:block}.note{background:var(--warn);padding:.75rem;border-radius:6px}
+header{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}.logo{font-size:1.2rem;color:var(--g)}header input{flex:1;min-width:12rem}header nav{width:100%}
+.hero{background:#07513c;color:#fff;border-radius:16px;padding:1.5rem}.hero h1{color:#fff;margin-top:0}
+.btn.alt{background:#ffb627;color:#2b1d00;margin:0 .5rem .5rem 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.75rem}.tiles button{font:inherit;font-size:1rem;padding:1rem;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:4px solid #ffb627;border-radius:10px;cursor:pointer}
+ul.p{display:grid;grid-template-columns:repeat(auto-fill,minmax(9rem,1fr));gap:.75rem}ul.p li{flex-direction:column;justify-content:space-between;align-items:flex-start;border:1px solid var(--line);border-radius:10px}
+main,header,footer{max-width:70rem}
+.bar{display:flex;gap:.5rem;overflow-x:auto;background:#3b2463;border-radius:8px;padding:.5rem}.bar button{font:inherit;white-space:nowrap;background:none;border:0;color:#fff;cursor:pointer;padding:.3rem .8rem}
+.hero{background:#241542;text-align:center;border-radius:0;padding:2rem 1rem;margin-top:.5rem}.hero h1{font-size:clamp(1.6rem,5vw,2.4rem)}.hero input{max-width:36rem;padding:.9rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.75rem;margin-top:1rem}.cards button{font:inherit;text-align:left;padding:1rem;background:var(--card);color:var(--ink);border:1px solid var(--line);border-left:6px solid #ffb627;border-radius:10px;cursor:pointer}
+.tiles{grid-template-columns:repeat(auto-fit,minmax(12rem,1fr))}.tiles button{text-align:left;border-top-width:1px;border-color:var(--line)}
+.hero{display:grid;grid-template-columns:1fr 2fr 1fr;align-items:end;gap:1rem;padding:1rem 1rem 0}.hero>div{align-self:center;padding-bottom:1rem}.art{width:100%;display:block}
+@media(max-width:700px){.hero{grid-template-columns:1fr 1fr}.hero>div{grid-column:1/-1;grid-row:1;padding-top:1rem}}
+</style>
+</head>
+<body>
+<header><strong class="logo">✚ Guru Kripa Medical Store</strong>
+<nav><a href="#shop">Products</a><a href="#rx">Prescription</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="bar"><button onclick="pick('General health')">General health</button><button onclick="pick('Baby care')">Baby care</button><button onclick="pick('Personal care')">Personal care</button><button onclick="pick('Devices')">Health devices</button></div>
+<section class="hero"><svg class="art" viewBox="0 0 220 170" role="img" aria-label="Two pharmacy staff with a message"><g transform="translate(55 0)"><path d="M-38 170l6-90q4-20 32-22 28 2 32 22l6 90z" fill="#cfc4e6"/><path d="M-12 60L0 92l12-32z" fill="#ffb627"/><rect x="-7" y="48" width="14" height="14" fill="#e8b48c"/><circle cy="32" r="22" fill="#e8b48c"/><path d="M-23 30q0-30 25-28 22 2 21 28-10-16-24-15-10 12-22 15z" fill="#1d1420"/><path d="M-9 34h.1M9 34h.1" stroke="#222" stroke-width="5" stroke-linecap="round"/><path d="M-7 43q7 6 14 0" fill="none" stroke="#7a2e24" stroke-width="2" stroke-linecap="round"/><path d="M-16 64q-8 40 16 46" fill="none" stroke="#3b2463" stroke-width="3"/><circle cy="112" r="5" fill="#3b2463"/><rect x="12" y="92" width="26" height="36" rx="3" fill="#fff"/><path d="M17 102h16M17 111h16M17 120h10" stroke="#888" stroke-width="3"/></g><g transform="translate(150 0)"><path d="M-30 45q-2-40 30-42 32 2 30 42z" fill="#2b1a14"/><path d="M-38 170l6-90q4-20 32-22 28 2 32 22l6 90z" fill="#fff"/><path d="M-12 60L0 92l12-32z" fill="#ffb627"/><rect x="-7" y="48" width="14" height="14" fill="#f1c29b"/><circle cy="32" r="22" fill="#f1c29b"/><path d="M-23 30q0-30 25-28 22 2 21 28-10-16-24-15-10 12-22 15z" fill="#2b1a14"/><path d="M-9 34h.1M9 34h.1" stroke="#222" stroke-width="5" stroke-linecap="round"/><path d="M-7 43q7 6 14 0" fill="none" stroke="#7a2e24" stroke-width="2" stroke-linecap="round"/><path d="M-16 64q-8 40 16 46" fill="none" stroke="#3b2463" stroke-width="3"/><circle cy="112" r="5" fill="#3b2463"/></g><g transform="translate(160 8)"><path d="M0 0h54v32H22l-12 10 2-10H0z" fill="#fff"/><path d="M20 10h26M20 21h18" stroke="#6b5a8a" stroke-width="4"/><circle r="11" fill="#ffb627"/><path d="M-6 0h12M0-6v12" stroke="#fff" stroke-width="4"/></g></svg><div><h1>Medicines and daily essentials</h1><input id="q" type="search" placeholder="Search health products" aria-label="Search health products" onkeydown="if(event.key==='Enter')$('shop').scrollIntoView()"></div><svg class="art" viewBox="0 0 220 170" role="img" aria-label="Nurse and doctor with capsules"><g transform="translate(75 0)"><path d="M-30 45q-2-40 30-42 32 2 30 42z" fill="#2b1a14"/><path d="M-38 170l6-90q4-20 32-22 28 2 32 22l6 90z" fill="#5fd0ab"/><path d="M-12 60L0 92l12-32z" fill="#ffb627"/><rect x="-7" y="48" width="14" height="14" fill="#c98e68"/><circle cy="32" r="22" fill="#c98e68"/><path d="M-23 30q0-30 25-28 22 2 21 28-10-16-24-15-10 12-22 15z" fill="#2b1a14"/><path d="M-9 34h.1M9 34h.1" stroke="#222" stroke-width="5" stroke-linecap="round"/><path d="M-7 43q7 6 14 0" fill="none" stroke="#7a2e24" stroke-width="2" stroke-linecap="round"/><path d="M-16 64q-8 40 16 46" fill="none" stroke="#3b2463" stroke-width="3"/><circle cy="112" r="5" fill="#3b2463"/><rect x="12" y="92" width="26" height="36" rx="3" fill="#fff"/><path d="M17 102h16M17 111h16M17 120h10" stroke="#888" stroke-width="3"/></g><g transform="translate(165 0)"><path d="M-38 170l6-90q4-20 32-22 28 2 32 22l6 90z" fill="#fff"/><path d="M-12 60L0 92l12-32z" fill="#ffb627"/><rect x="-7" y="48" width="14" height="14" fill="#e8b48c"/><circle cy="32" r="22" fill="#e8b48c"/><path d="M-23 30q0-30 25-28 22 2 21 28-10-16-24-15-10 12-22 15z" fill="#1d1420"/><path d="M-9 34h.1M9 34h.1" stroke="#222" stroke-width="5" stroke-linecap="round"/><path d="M-7 43q7 6 14 0" fill="none" stroke="#7a2e24" stroke-width="2" stroke-linecap="round"/><path d="M-16 64q-8 40 16 46" fill="none" stroke="#3b2463" stroke-width="3"/><circle cy="112" r="5" fill="#3b2463"/></g><g transform="translate(8 8)"><path d="M0 0h54v32H22l-12 10 2-10H0z" fill="#fff"/><path d="M20 10h26M20 21h18" stroke="#6b5a8a" stroke-width="4"/><circle r="11" fill="#ffb627"/><path d="M-6 0h12M0-6v12" stroke="#fff" stroke-width="4"/></g><g transform="translate(20 95) rotate(-35)"><rect x="-18" y="-8" width="36" height="16" rx="8" fill="#fff"/><path d="M0-8h10a8 8 0 010 16H0z" fill="#5fd0ab"/></g><g transform="translate(200 20) rotate(-50)"><rect x="-18" y="-8" width="36" height="16" rx="8" fill="#fff"/><path d="M0-8h10a8 8 0 010 16H0z" fill="#ff7a59"/></g></svg></section>
+<div class="cards"><button onclick="send('Hello, I am attaching my prescription.')">📄 <b>Upload prescription</b><small>Send it on WhatsApp</small></button>
+<button onclick="send('Hello, please set a refill reminder for me.')">⏰ <b>Refill reminder</b><small>Ask on WhatsApp</small></button>
+<button onclick="send('Hello, do you deliver to my area?')">🛵 <b>Home delivery</b><small>Check your area</small></button></div>
+<h2>Ask by health need</h2>
+<div class="tiles"><button onclick="send('Hello, I need help with diabetes care products.')">🩸 Diabetes care</button><button onclick="send('Hello, I need help with heart care products.')">❤️ Heart care</button><button onclick="send('Hello, I need help with stomach care products.')"><svg viewBox="0 0 24 24" width="20" height="20" style="vertical-align:-4px" aria-hidden="true"><path d="M10 2v6c2 2 3-2 7-1s5 6 3 10-7 6-11 4c-2-1-3 0-3 2H3c0-5 3-7 6-6 2 0 1-3-2-5V2z" fill="#f28b82"/></svg> Stomach care</button><button onclick="send('Hello, I need help with pain relief products.')">🤕 Pain relief</button><button onclick="send('Hello, I need help with oral care products.')">🦷 Oral care</button><button onclick="send('Hello, I need help with breathing care products.')">🫁 Breathing care</button><button onclick="send('Hello, I need help with elderly care products.')">🧓 Elderly care</button><button onclick="send('Hello, I need help with cold and immunity products.')">🤧 Cold and immunity</button></div>
+<p class="note"><strong>Offers:</strong> ask us about this week’s offers.</p>
+<h2>Shop by category</h2>
+<div class="tiles"><button onclick="pick('General health')">🩹<br>General health</button><button onclick="pick('Baby care')">🍼<br>Baby care</button><button onclick="pick('Personal care')">🧴<br>Personal care</button><button onclick="pick('Devices')">🌡️<br>Devices</button></div>
+<h2 id="shop">Products</h2>
+<select id="c" aria-label="Category"><option value="">All categories</option><option>General health</option><option>Baby care</option><option>Personal care</option><option>Devices</option></select>
+<small>Sample list. Ask us for price (MRP), maker and stock.</small>
+<ul class="p" id="list"></ul>
+<h3>Your order list</h3>
+<p id="cart">Nothing added yet.</p>
+<textarea id="addr" placeholder="Delivery address (leave blank for store pickup)" aria-label="Delivery address"></textarea>
+<button class="btn" onclick="order()">Send order on WhatsApp</button>
+<p><small>Pay by UPI or cash. Delivery area, charges, time and order status are confirmed on WhatsApp.</small></p>
+
+<details id="admin"><summary>Stock update (maalik aur worker)</summary>
+<input id="an" placeholder="Product name" aria-label="Product name">
+<select id="ac" aria-label="Category"><option>General health</option><option>Baby care</option><option>Personal care</option><option>Devices</option></select>
+<input id="ap" type="number" min="0" step="0.01" placeholder="Price (₹)" aria-label="Price">
+<input id="as" type="number" min="0" step="1" placeholder="Stock quantity" aria-label="Stock quantity">
+<button class="btn" onclick="save()">Save</button><p id="msg" role="status">Loading…</p><ul id="al"></ul></details>
+<details><summary>Timing update (maalik aur worker)</summary>
+<label>Opening time <input id="to" type="time"></label><label>Closing time <input id="tc" type="time"></label>
+<p>Open days: <label><input type="checkbox" name="day" value="Mon" style="width:auto"> Mon</label> <label><input type="checkbox" name="day" value="Tue" style="width:auto"> Tue</label> <label><input type="checkbox" name="day" value="Wed" style="width:auto"> Wed</label> <label><input type="checkbox" name="day" value="Thu" style="width:auto"> Thu</label> <label><input type="checkbox" name="day" value="Fri" style="width:auto"> Fri</label> <label><input type="checkbox" name="day" value="Sat" style="width:auto"> Sat</label> <label><input type="checkbox" name="day" value="Sun" style="width:auto"> Sun</label> </p><input id="tn" placeholder="Note, e.g. holiday closed" aria-label="Note">
+<button class="btn" onclick="saveTime()">Save timing</button><p id="tm" role="status"></p></details>
+<h2 id="rx">Prescription medicines</h2>
+<p>Tap below, then attach a clear photo of your prescription in the chat. Our pharmacist checks it before confirming your order.</p>
+<button class="btn" onclick="send('Hello, I am attaching my prescription.')">Send prescription</button>
+<p class="note">Prescription medicines are supplied only against a valid prescription. We do not sell narcotic or Schedule X medicines online.</p>
+
+<h2 id="about">About us</h2>
+<p>Guru Kripa Medical Store serves local families.<br>
+Pharmacist: [Name], Reg. no. [Number]<br>Drug licence no.: [Number]<br>GSTIN: [Number, if registered]<br>Experience: [Years]</p>
+
+<h2 id="contact">Contact</h2>
+<p>Address: [Shop address]<br>Hours: <span id="hours">[Opening hours]</span><br>Emergency number: [Number, if any]<br>
+<a href="https://www.google.com/maps/search/Guru+Kripa+Medical+Store" target="_blank" rel="noopener">Find us on Google Maps</a></p>
+
+<h2>Policies</h2>
+<details><summary>Privacy</summary>Your details and prescription are used only to handle your order, and are sent to us through WhatsApp.</details>
+<details><summary>Terms</summary>Orders are confirmed only after we check stock and, where needed, the prescription.</details>
+<details><summary>Returns and refunds</summary>Tell us about a wrong or damaged item within 24 hours with the bill. Opened and cold-storage items cannot be returned unless we made the error.</details>
+</main>
+<footer><small>© Guru Kripa Medical Store</small></footer>
+<script>
+const PHONE='910000000000';
+let P=[['ORS sachets','General health'],['Antiseptic liquid','General health'],['Adhesive bandages','General health'],['Baby diapers','Baby care'],['Baby wipes','Baby care'],['Sunscreen','Personal care'],['Sanitary pads','Personal care'],['Digital thermometer','Devices'],['BP monitor','Devices'],['Glucometer','Devices']];
+const cart={},$=id=>document.getElementById(id);
+function send(t){window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(t),'_blank')}
+function draw(){const list=$('list');list.innerHTML='';
+P.filter(([n,c])=>n.toLowerCase().includes($('q').value.toLowerCase())&&(!$('c').value||c===$('c').value)).forEach(([n,c,price,qty])=>{
+const li=document.createElement('li'),t=document.createElement('span'),m=document.createElement('small'),btn=document.createElement('button');
+t.textContent=n;m.textContent=c+(price!=null?' | ₹'+price:'')+(qty===0?' | Out of stock':'');t.append(m);
+btn.className='btn';btn.textContent='Add';btn.disabled=qty===0;btn.onclick=()=>{cart[n]=(cart[n]||0)+1;show()};li.append(t,btn);list.append(li)});
+if(!list.children.length)list.innerHTML='<li>No match. Ask us on WhatsApp.</li>'}
+function show(){const box=$('cart');box.textContent='';const k=Object.keys(cart);if(!k.length){box.textContent='Nothing added yet.';return}
+k.forEach(n=>{const b=document.createElement('button');b.className='btn';b.style.margin='0 .4rem .4rem 0';b.textContent=`${n} × ${cart[n]} (remove one)`;b.onclick=()=>{if(!--cart[n])delete cart[n];show()};box.append(b)})}
+function order(){const k=Object.keys(cart);if(!k.length){$('cart').textContent='Add a product first.';return}
+send('Order:\n'+k.map(n=>n+' x '+cart[n]).join('\n')+'\nAddress: '+($('addr').value||'Store pickup'))}
+function pick(c){$('c').value=c;draw();$('shop').scrollIntoView()}
+$('q').oninput=$('c').onchange=draw;draw();
+let db=null;
+async function save(){const n=$('an').value.trim(),price=$('ap').value,qty=$('as').value;
+if(!db)return $('msg').textContent='Saving is not available in this view.';
+if(!n||price===''||qty===''||price<0||qty<0)return $('msg').textContent='Enter name, price and stock.';
+const id=encodeURIComponent(n.toLowerCase()).replace(/[^a-z0-9]/g,'-').slice(0,80);
+try{await db.doc('products/'+id).set({n,c:$('ac').value,price:Number(price),qty:Math.floor(Number(qty))});$('msg').textContent='Saved: '+n}
+catch(e){$('msg').textContent='Not saved. Only the owner or an approved worker can update stock.'}}
+(async()=>{try{db=await claude.use('db')}catch(e){}
+if(!db){$('msg').textContent='Saving is not available in this view.';return}
+db.doc('settings/shop').onSnapshot(d=>{if(!d.exists)return;const t=d.data();
+$('hours').textContent=`${ampm(t.open)} to ${ampm(t.close)}, ${t.days.join(', ')}${t.note?'. '+t.note:''}`;
+$('to').value=t.open;$('tc').value=t.close;$('tn').value=t.note||'';boxes().forEach(b=>b.checked=t.days.includes(b.value))},()=>{$('tm').textContent='Could not load timing.'});
+db.collection('products').onSnapshot(q=>{const rows=q.docs.map(d=>({id:d.id,...d.data()}));$('msg').textContent=rows.length+' saved products';
+if(rows.length){P=rows.map(r=>[String(r.n),String(r.c),r.price,r.qty]);draw()}
+$('al').replaceChildren(...rows.map(r=>{const li=document.createElement('li'),e=document.createElement('button'),d=document.createElement('button');
+li.textContent=`${r.n}: ₹${r.price}, stock ${r.qty} `;e.textContent='Edit';d.textContent='Delete';
+e.onclick=()=>{$('an').value=r.n;$('ac').value=r.c;$('ap').value=r.price;$('as').value=r.qty};
+d.onclick=async()=>{if(d.textContent==='Delete'){d.textContent='Confirm delete';return}try{await db.doc('products/'+r.id).delete()}catch(x){$('msg').textContent='Could not delete.'}};
+li.append(e,d);return li}))},()=>{$('msg').textContent='Could not load stock.'})})();
+function ampm(t){const[h,m]=String(t).split(':').map(Number);return (h%12||12)+':'+String(m).padStart(2,'0')+(h<12?' AM':' PM')}
+function boxes(){return[...document.getElementsByName('day')]}
+async function saveTime(){const open=$('to').value,close=$('tc').value,days=boxes().filter(b=>b.checked).map(b=>b.value);
+if(!db)return $('tm').textContent='Saving is not available in this view.';
+if(!open||!close||!days.length)return $('tm').textContent='Choose both times and at least one day.';
+try{await db.doc('settings/shop').set({open,close,days,note:$('tn').value.trim()});$('tm').textContent='Timing saved.'}
+catch(e){$('tm').textContent='Not saved. Only the owner or an approved worker can change timing.'}}
+</script>
+</body>
+</html>
